@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Habit Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero__text">
+        <h1>🌟 Smart Habit Tracker</h1>
+        <p>Build consistency with streaks, mini calendars, and a delightful UI.</p>
+      </div>
+      <img class="hero__img" alt="habit illustration"
+        src="https://images.unsplash.com/photo-1518085250887-2f903c200fee?q=80&w=1200&auto=format&fit=crop" />
+    </header>
+
+    <!-- Quote -->
+    <section class="card quote">
+      <span class="quote__mark">“</span>
+      <div class="quote__wrap">
+        <p id="quoteText">Small steps, big results.</p>
+        <span id="quoteAuthor">— Habit Tracker</span>
+      </div>
+    </section>
+
+    <!-- Controls -->
+    <section class="card controls">
+      <div class="controls__left">
+        <input id="habitName" type="text" placeholder="Add a new habit… e.g., Morning Walk" />
+        <input id="habitTime" type="time" />
+        <input id="habitColor" type="color" value="#7c3aed" />
+        <button id="addHabitBtn" class="btn primary">+ Add Habit</button>
+      </div>
+      <div class="controls__right">
+        <input id="searchInput" class="search" type="text" placeholder="Search habits…" />
+        <button id="clearSearch" class="btn ghost">Clear</button>
+      </div>
+      <p id="alertMessage" class="alert"></p>
+    </section>
+
+    <!-- Stats -->
+    <section class="grid stats">
+      <div class="card stat">
+        <div class="stat__title">Total Habits</div>
+        <div id="totalHabits" class="stat__value">0</div>
+      </div>
+      <div class="card stat">
+        <div class="stat__title">Today Completed</div>
+        <div id="todayCompleted" class="stat__value">0</div>
+      </div>
+      <div class="card stat">
+        <div class="stat__title">Best Streak</div>
+        <div id="bestStreak" class="stat__value">0</div>
+      </div>
+      <div class="card stat">
+        <div class="stat__title">7-Day Avg</div>
+        <div id="sevenDayAvg" class="stat__value">0%</div>
+      </div>
+    </section>
+
+    <!-- Habits List -->
+    <section class="card">
+      <div class="card__header">
+        <h2>Your Habits</h2>
+      </div>
+      <div id="habitList" class="habits"></div>
+      <div id="emptyState" class="empty">No habits yet. Add your first one ✨</div>
+    </section>
+
+    <!-- Badge / Streak Message -->
+    <section class="card">
+      <h2>🏆 Achievements</h2>
+      <p id="badgeMessage">No streak yet. Keep going!</p>
+    </section>
+
+    <footer class="footer">
+      <span>Local-first • Offline ready • Built with ❤️ by Final Year Student</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
